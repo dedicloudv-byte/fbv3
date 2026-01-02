@@ -1,0 +1,11 @@
+                const updateMessage = `
+🔄 *PROSES BERJALAN...*
+
+✅ Selesai: ${completed}/${activeAccounts.length}
+✅ Berhasil: ${success}
+❌ Gagal: ${failed}
+
+👤 Akun saat ini: ${account.email || account.id.substring(0, 8)}...
+                `.trim();
+
+                await this.bot.telegram.editMessageText(
